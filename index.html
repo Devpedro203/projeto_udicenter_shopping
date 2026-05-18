@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Udi Center - Mall & Office</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            numbers: ['Barlow Condensed', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#003833',
+              medium: '#004D40',
+              accent: '#14B8A6',
+              light: '#E0F2F1',
+              white: '#FFFFFF',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="flex h-screen bg-brand-light text-brand-dark">
+
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar__header">
+      <img src="./assets/images/logo.png" alt="Logo Udi Center">
+    </div>
+
+    <nav class="sidebar__nav">
+      <a href="#hero">Início</a>
+      <a href="#conceito">Sobre</a>
+      <a href="#video">Tour Virtual</a>
+      <a href="#segmentos">Mix de Lojas</a>
+      <a href="#plantas">Plantas</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+
+    <section id="hero" class="hero-section reveal">
+      <div class="hero-section__content">
+        <span class="hero-section__label">Lançamento Exclusivo</span>
+
+        <h1>Udi Center</h1>
+
+        <p>
+          O primeiro centro integrado multiuso da região.
+        </p>
+      </div>
+    </section>
+
+    <section id="conceito" class="section reveal">
+      <div class="container">
+        <h2>Sobre o Projeto</h2>
+
+        <p>
+          Estrutura profissional reorganizada para publicação no GitHub.
+        </p>
+      </div>
+    </section>
+
+    <section id="segmentos" class="section reveal">
+      <div class="container">
+        <h2>Mix de Oportunidades</h2>
+
+        <div class="cards-grid">
+
+          <article class="segment-card">
+            <h3>Tech & Services</h3>
+            <p>Estruturas modernas para tecnologia e serviços.</p>
+          </article>
+
+          <article class="segment-card">
+            <h3>Saúde</h3>
+            <p>Ambiente ideal para clínicas e bem-estar.</p>
+          </article>
+
+          <article class="segment-card">
+            <h3>Outlet & Mall</h3>
+            <p>Mix diversificado de lojas e experiências.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 Udi Center. Todos os direitos reservados.</p>
+    </footer>
+
+  </main>
+
+  <script src="./assets/js/sidebar.js"></script>
+  <script src="./assets/js/gallery.js"></script>
+  <script src="./assets/js/animations.js"></script>
+  <script src="./assets/js/tabs.js"></script>
+
+</body>
+</html>
